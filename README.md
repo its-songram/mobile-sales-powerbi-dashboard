@@ -1,9 +1,9 @@
 # mobile-sales-powerbi-dashboard
-# 📊 Motorola Mobile Sales Dashboard | Power BI
+# 📊 Mobile Sales Dashboard | Power BI
 
 ## 📌 About the Project
 
-This is my Power BI dashboard project based on Motorola mobile sales data.
+This is my Power BI dashboard project based on Mobile Sales data.
 
 I created this dashboard as part of my Data Analytics learning journey. The main goal of this project is to understand mobile sales performance and present the data through interactive charts and visuals.
 
